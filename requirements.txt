@@ -1,0 +1,10 @@
+langchain>=0.3.0
+langchain-groq
+langchain-huggingface
+langchain-community
+langgraph
+faiss-cpu
+streamlit
+numpy
+huggingface_hub
+sentence-transformers
